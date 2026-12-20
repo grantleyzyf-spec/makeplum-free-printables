@@ -69,6 +69,13 @@ All 6 independent web apps under [makeplum.com](https://makeplum.com/) prioritiz
 
 ---
 
+<!-- AUTO-DEVTO-NOTES:START -->
+## Engineering Notes & Build Logs
+
+- [How I Built Deterministic 300-DPI Print-Ready PDF Generators in Python (Without Headless Chrome)](https://dev.to/grantleyzyfspec/how-i-built-deterministic-300-dpi-print-ready-pdf-generators-in-python-without-headless-chrome-4hh8)
+<!-- AUTO-DEVTO-NOTES:END -->
+---
+
 ## License
 
 Repository documentation, layout templates, and original MakePlum printable designs are released under the [MIT License](LICENSE) for personal, classroom, and DIY event printing. Chinese glyph stroke-order data follows the upstream Arphic Public License (ARPL) from Make Me a Hanzi.
