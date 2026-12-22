@@ -73,6 +73,7 @@ All 6 independent web apps under [makeplum.com](https://makeplum.com/) prioritiz
 ## Engineering Notes & Build Logs
 
 - [How I Built Deterministic 300-DPI Print-Ready PDF Generators in Python (Without Headless Chrome)](https://dev.to/grantleyzyfspec/how-i-built-deterministic-300-dpi-print-ready-pdf-generators-in-python-without-headless-chrome-4hh8)
+- [HTTP 200 Lied to Me for 48 Hours — So I Built a Zero-Dependency Python CLI to Catch Silent Site Leaks](https://dev.to/grantleyzyfspec/http-200-lied-to-me-for-48-hours-so-i-built-a-zero-dependency-python-cli-to-catch-silent-site-2dmd)
 <!-- AUTO-DEVTO-NOTES:END -->
 ---
 
